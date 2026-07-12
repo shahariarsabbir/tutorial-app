@@ -1,0 +1,36 @@
+.navbar-content {
+	padding: 10px;
+	background: rgb(9, 96, 12);
+	display: flex;
+	justify-content: center;
+	gap: 25px;
+	position: sticky;
+	top: 0;
+	z-index: 999;
+}
+
+.navbar-content a {
+	text-decoration: none;
+	color: rgb(252, 252, 252);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+.navbar-content a:hover {
+	color: rgb(61, 111, 144);
+}
+.logo-content {
+	background-color: rgb(77, 77, 167);
+	text-align: center;
+	padding: 20px;
+	color: white;
+}
+.logo-content a {
+	text-decoration: none;
+	color: white;
+	font-size: 1.3em;
+	font-weight: 900;
+	font-family: fantasy;
+}
+.logo-content a:hover {
+	color: gray;
+}
